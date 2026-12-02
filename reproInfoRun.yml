@@ -4,7 +4,7 @@
 pool: default
 
 steps:
-- script: echo testing gh throttling vgddddddd
+- script: echo testing gh throttling vgdddddddd
 
 # steps:
 # - script: echo hello
