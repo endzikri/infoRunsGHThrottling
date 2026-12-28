@@ -9,7 +9,7 @@ trigger:
 pool: default
 
 steps:
-- script: echo Hello, world!a
+- script: echo Hello, world!af
   displayName: 'Run a one-line script'
 
 - script: |
