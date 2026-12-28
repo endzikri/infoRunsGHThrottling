@@ -9,5 +9,6 @@ trigger:
 pool: default
 
 steps:
-- script: echo Hello, world!af
-  displayName: 'Run a one-line script'
+- task: Delay@1
+  inputs:
+    delayForMinutes: '0'
