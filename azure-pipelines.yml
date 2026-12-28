@@ -9,6 +9,4 @@ trigger:
 pool: default
 
 steps:
-- task: Delay@1
-  inputs:
-    delayForMinutes: '0'
+- checkout: self
